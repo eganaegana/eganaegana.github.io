@@ -1,0 +1,61 @@
+/* Shared styles for every page. Colors and fonts are set here, once. */
+:root {
+  --bg: #f0f4f4;
+  --text: #263333;
+  --muted: #566666;
+  --link: #245959;
+  --rule: #ffffff;
+  --line: #cfdada;
+  --body-font: "Source Sans 3", "Source Sans Pro", Helvetica, Arial, sans-serif;
+  --title-font: "Barlow Condensed", "DIN Condensed", "Arial Narrow", sans-serif;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--bg); color: var(--text); font: 400 17px/1.6 var(--body-font); }
+a { color: var(--link); text-decoration: none; }
+a:hover { text-decoration: underline; }
+a:focus-visible, button:focus-visible { outline: 2px solid var(--link); outline-offset: 3px; }
+.wrap { max-width: 1010px; margin: 0 auto; padding: 0 24px; }
+
+header .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 16px 40px; padding-top: 72px; padding-bottom: 56px; }
+.site-name { font: 600 40px/1.1 var(--title-font); text-transform: uppercase; }
+.site-name a { color: var(--text); text-decoration: none; }
+nav { display: flex; flex-wrap: wrap; gap: 4px 28px; }
+nav a { padding: 8px 0; border-bottom: 2px solid transparent; color: var(--text); font-size: 13px; letter-spacing: .15em; text-transform: uppercase; }
+nav a:hover { text-decoration: none; border-color: var(--line); }
+nav a[aria-current] { border-color: var(--link); }
+main { border-top: 2px solid var(--rule); padding-top: 56px; padding-bottom: 96px; }
+
+h1 { margin: 0 0 24px; font: 600 34px/1.2 var(--title-font); }
+h2 { margin: 56px 0 16px; font: 600 26px/1.25 var(--title-font); scroll-margin-top: 24px; }
+h3 { margin: 32px 0 8px; font-size: 18px; font-weight: 600; }
+p { margin: 0 0 16px; max-width: 72ch; }
+.muted { color: var(--muted); }
+ul.plain { margin: 0; padding: 0; list-style: none; }
+ul.plain > li { margin: 0 0 18px; max-width: 76ch; }
+.links a { margin-right: 18px; }
+.jump { display: flex; flex-wrap: wrap; gap: 4px 28px; margin-bottom: 40px; }
+
+/* Home */
+.intro { display: grid; grid-template-columns: 2fr 3fr; gap: 48px; align-items: start; }
+.intro img { display: block; width: 100%; height: auto; }
+
+/* Publications */
+.pub { display: grid; grid-template-columns: 5.5em 1fr; }
+.pub .year { color: var(--muted); }
+.topics { display: block; color: var(--muted); font-size: 14px; }
+.filters { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 28px; }
+.filters button { padding: 6px 12px; border: 1px solid var(--line); border-radius: 4px; background: transparent; color: var(--link); font: inherit; font-size: 15px; cursor: pointer; }
+.filters button:hover { border-color: var(--link); }
+.filters button[aria-pressed="true"] { background: var(--link); border-color: var(--link); color: #fff; }
+[hidden] { display: none !important; }
+
+footer { padding-bottom: 48px; color: var(--muted); font-size: 14px; }
+
+@media (max-width: 720px) {
+  header .wrap { padding-top: 36px; padding-bottom: 28px; }
+  nav { gap: 0 22px; }
+  main { padding-top: 36px; }
+  .intro { grid-template-columns: 1fr; gap: 28px; }
+  .pub { grid-template-columns: 1fr; }
+}
