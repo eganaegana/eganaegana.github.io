@@ -53,6 +53,7 @@ ul.plain > li { margin: 0 0 18px; max-width: 76ch; }
 /* Course pages */
 .crumb { margin-bottom: 8px; font-size: 15px; }
 ul.handouts > li { display: grid; grid-template-columns: 5.5em 1fr; margin-bottom: 18px; }
+ul.tools { padding-left: 1.5em; }
 .topic { font-weight: 600; }
 .readings { font-size: 16px; line-height: 1.45; margin-top: 2px; }
 
