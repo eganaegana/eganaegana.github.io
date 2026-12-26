@@ -50,6 +50,12 @@ ul.plain > li { margin: 0 0 18px; max-width: 76ch; }
 .filters button[aria-pressed="true"] { background: var(--link); border-color: var(--link); color: #fff; }
 [hidden] { display: none !important; }
 
+/* Course pages */
+.crumb { margin-bottom: 8px; font-size: 15px; }
+ul.handouts > li { display: grid; grid-template-columns: 5.5em 1fr; margin-bottom: 18px; }
+.topic { font-weight: 600; }
+.readings { font-size: 16px; line-height: 1.45; margin-top: 2px; }
+
 footer { padding-bottom: 48px; color: var(--muted); font-size: 14px; }
 
 @media (max-width: 720px) {
