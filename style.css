@@ -59,6 +59,19 @@ ul.tools, ul.indent { padding-left: 1.5em; }
 .topic { font-weight: 600; }
 .readings { font-size: 16px; line-height: 1.45; margin-top: 2px; }
 
+/* Handout index */
+#finder label { display: block; margin-bottom: 6px; font-weight: 600; }
+#finder input { width: 100%; max-width: 34em; margin-bottom: 16px; padding: 10px 12px; border: 1px solid var(--muted); border-radius: 4px; background: #fff; color: var(--text); font: inherit; }
+#finder input:focus-visible { outline: 2px solid var(--link); outline-offset: 2px; }
+#finder .filters { margin-bottom: 12px; }
+#topics .jump, #authors .jump { font-size: 16px; }
+.group h3 { margin: 40px 0 12px; scroll-margin-top: 24px; }
+.works ul { margin: 2px 0 0; padding-left: 1.5em; list-style: none; }
+.works li { max-width: 76ch; }
+.works .item { margin-bottom: 4px; line-height: 1.45; }
+.source { display: block; }
+.source, .source a { color: var(--muted); font-size: 15px; }
+
 footer { padding-bottom: 48px; color: var(--muted); font-size: 14px; }
 
 @media (max-width: 720px) {
